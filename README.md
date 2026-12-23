@@ -37,5 +37,6 @@
 
 ## 其他
 
+- 2026 年全国大学生数学竞赛，省级一等奖
 - C 语言；能阅读和调试 Verilog（硬件描述语言）；借助 AI 写 Python、JavaScript 测试脚本
 - 常用 Claude、Gemini、GPT，早期用 DeepSeek
