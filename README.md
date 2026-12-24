@@ -1,10 +1,12 @@
 # 若初 Ruochu
 
-这里放着我做的几样东西：一台播放器、一座三维展厅和一个小工具。都是和 AI 协作做的，代码主要由 AI 生成；我负责提需求、定标准、排查问题和验收。
+这里放着我做的几样东西，分成竞赛、课程设计、游戏、网站和工具四类。两个课程设计的方案和电路是我自己做的；其余是和 AI 协作，代码主要由 AI 生成，我负责提需求、定标准、排查问题和验收。
 
-完整介绍和演示视频在 **[ruochu.wiki](https://ruochu.wiki)**（需要邀请码）。没有邀请码也能看展厅：按 [ruochu-hall](https://github.com/ruochuawa/ruochu-hall) 里的说明，在自己电脑上就能打开。
+**想先看个大概，可以直接[走进三维展厅](https://ruochuawa.github.io/ruochu-hall/)**，大部分作品都摆在里面，打开网页就能逛（国内打开可能慢，有时打不开）。更完整的介绍和演示视频在 [ruochu.wiki](https://ruochu.wiki)，需要邀请码。
 
-## 不接电脑就能放图片和音乐的播放器
+## 竞赛
+
+### 不接电脑就能放图片和音乐的播放器
 
 <img src="assets/fpga-board.webp" width="420" alt="运行中的安路开发板：红色数码管显示状态读数，绿色指示灯亮起">
 
@@ -17,21 +19,68 @@
 
 代码：[fpga-player](https://github.com/ruochuawa/fpga-player)
 
-## 能走进去的三维展厅
+## 课程设计
 
-<img src="assets/hall.webp" width="420" alt="三维展厅夜景：圆形展馆，中间是水池和转动的芯片，窗外是月夜的海">
+### 能随便改号码的自动拨号机
 
-用 Three.js（网页三维库）和 Blender（三维建模软件）做的圆形展馆，作品和获奖经历摆在四周的展台上，可以走近看。笔记本自带的英特尔显卡，全高清画面实测约 60 帧每秒。
+<img src="assets/dialer-running.webp" width="420" alt="仿真运行画面：数码管显示正拨到第 7 位，数字是 7">
 
-代码：[ruochu-hall](https://github.com/ruochuawa/ruochu-hall)
+用计数器、选择芯片和逻辑门搭的，没有单片机。一秒拨一位，数码管同时显示拨到第几位、这一位是几。号码和位数放在小开关里，换号码不用动电路，1 到 15 位都能设。
 
-## AI 长对话的用量守卫
+说明和仿真工程：[auto-dialer](https://github.com/ruochuawa/auto-dialer)
+
+### 用八个运放搭的函数发生器
+
+<img src="assets/function-generator.webp" width="420" alt="仿真示波器画面：方波、三角波和正弦波">
+
+同时输出方波、三角波和正弦波，频率分三档，幅度也能调，没有用专门的波形芯片。仿真里量到的频率从约 5.8 Hz 到 4.9 kHz，调幅度时频率基本不变。
+
+说明和仿真工程：[function-generator](https://github.com/ruochuawa/function-generator)
+
+## 游戏
+
+### 我的世界冒险模组《星渊》
+
+<img src="assets/xingyuan-rift.webp" width="420" alt="游戏截图：发光的蓝色裂隙立在祭坛上，外面绕着符文圆环">
+
+给《我的世界》1.20.1 加的一条冒险线：从末地继续往下，走进几个新世界，各有自己的生物、建筑、装备和首领。我定世界观、玩法和数值，进游戏试手感，再逐项提修改。
+
+- 约 70 种生物和首领，49 座建筑，325 个配方
+- 还在开发，前两个世界已经成形
+
+代码：[shattered-stars](https://github.com/ruochuawa/shattered-stars)
+
+### 陪我联机玩《我的世界》的 AI 伙伴
+
+<img src="assets/companion-hut.webp" width="420" alt="AI 伙伴站在照图纸盖好的石头小屋旁边，测试世界，用网页查看器画的">
+
+会进到游戏里跟我一起玩：听得懂中文，能挖矿、合成、盖房、打怪、送东西，没人派活时自己找事做。底子是开源项目 [Mindcraft](https://github.com/mindcraft-bots/mindcraft)，我在上面改。
+
+代码：[minecraft-ai-companion](https://github.com/ruochuawa/minecraft-ai-companion)
+
+## 网站和工具
+
+### 能走进去的三维展厅
+
+<a href="https://ruochuawa.github.io/ruochu-hall/"><img src="assets/hall.webp" width="420" alt="三维展厅夜景：圆形展馆，中间是水池，两边是展台，窗外是月夜的海"></a>
+
+用 Three.js（网页三维库）和 Blender（三维建模软件）做的圆形展馆，作品按四类摆在展台上，可以走近看。笔记本自带的英特尔显卡，全高清画面实测约 60 帧每秒。
+
+直接逛：[ruochuawa.github.io/ruochu-hall](https://ruochuawa.github.io/ruochu-hall/)　代码：[ruochu-hall](https://github.com/ruochuawa/ruochu-hall)
+
+### AI 长对话的用量守卫
 
 和 AI 连续写代码，对话太长就会超限、丢掉进度。这个小脚本盯着对话长度：到第一条线提醒先写交接，到第二条线直接暂停。我自己日常在用。
 
 代码：[claude-context-guard](https://github.com/ruochuawa/claude-context-guard)
 
-## 自己搭的服务
+### 用自己的显卡跑小模型的网页
+
+点哪个模型就载入哪个，能看显存占用，可以多账号。最初是给一台只有 8 GB 显存的笔记本写的，一次只放得下一个模型，所以换模型和看显存放在最显眼的地方。
+
+代码：[local-model-lab](https://github.com/ruochuawa/local-model-lab)
+
+### 自己搭的服务
 
 域名邮箱、本地小模型、远程写代码，都挂在自己的域名下，平时自己用。
 
