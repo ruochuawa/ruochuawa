@@ -78,6 +78,14 @@
 
 直接逛：[ruochuawa.github.io/ruochu-hall](https://ruochuawa.github.io/ruochu-hall/)　代码：[ruochu-hall](https://github.com/ruochuawa/ruochu-hall)
 
+### 网页里的实时液体仿真
+
+<a href="https://ruochuawa.github.io/liquid-sim/"><img src="assets/liquid-sim.webp" width="420" alt="玻璃水槽里，塌下来的水柱刚撞上圆柱桥墩，两边溅起水珠，池底有晃动的光斑"></a>
+
+水柱塌下来撞上桥墩，翻起浪花再慢慢静下来。水是打开网页后在显卡上现算的，同时给出桥墩受力和动能，能换场景、慢放、导出数据。原版由 Gemini 生成，水的算法和画面由 Claude 重写。没有和真实实验对比过，适合看现象，不能拿去做工程设计。
+
+直接玩：[ruochuawa.github.io/liquid-sim](https://ruochuawa.github.io/liquid-sim/)（要用电脑上新版的 Chrome 或 Edge）　代码：[liquid-sim](https://github.com/ruochuawa/liquid-sim)
+
 ### AI 长对话的用量守卫
 
 和 AI 连续写代码，对话太长就会超限、丢掉进度。这个小脚本盯着对话长度：到第一条线提醒先写交接，到第二条线直接暂停。我自己日常在用。
