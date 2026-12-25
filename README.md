@@ -1,6 +1,6 @@
 # 若初 Ruochu
 
-这里放着我做的几样东西，分成竞赛、课程设计、游戏、网站和工具四类。两个课程设计的方案和电路是我自己做的；其余是和 Gemini、Claude、DeepSeek、GPT 这些 AI 协作，代码主要由它们生成，我负责提需求、定标准、排查问题和验收。
+这里放着我做的几样东西，分成竞赛、电路和课程设计、游戏、网站和工具四类。两个课程设计的方案和电路是我自己做的，兔头流水灯从原理图、电路板到焊接也都是我一个人做的；其余是和 Gemini、Claude、DeepSeek、GPT 这些 AI 协作，代码主要由它们生成，我负责提需求、定标准、排查问题和验收。
 
 **想先看个大概，可以直接[走进三维展厅](https://ruochuawa.github.io/ruochu-hall/)**，大部分作品都摆在里面，打开网页就能逛（国内打开可能慢，有时打不开）。更完整的介绍和演示视频在 [ruochu.wiki](https://ruochu.wiki)，需要邀请码。
 
@@ -19,7 +19,7 @@
 
 代码：[fpga-player](https://github.com/ruochuawa/fpga-player)
 
-## 课程设计
+## 电路和课程设计
 
 ### 能随便改号码的自动拨号机
 
@@ -36,6 +36,16 @@
 同时输出方波、三角波和正弦波，频率分三档，幅度也能调，没有用专门的波形芯片。仿真里量到的频率从约 5.8 Hz 到 4.9 kHz，调幅度时频率基本不变。
 
 说明和仿真工程：[function-generator](https://github.com/ruochuawa/function-generator)
+
+### 用 73 颗灯珠摆成的兔头流水灯
+
+<img src="assets/rabbit-board.webp" width="420" alt="电路板三维图：红色灯珠摆成一只眨着眼的兔子头，右边是两个芯片插座、电容和可调电阻">
+
+灯珠摆成一只眨着眼的兔子头，分 10 步轮流点亮。没有单片机，也没有程序：NE555（定时芯片）打节拍，CD4017（计数芯片）数步数。原理图、电路板和焊接都是我一个人做的。
+
+上面是立创软件生成的三维图，不是实拍。
+
+说明和电路板工程：[rabbit-led-chaser](https://github.com/ruochuawa/rabbit-led-chaser)
 
 ## 游戏
 
@@ -73,6 +83,16 @@
 和 AI 连续写代码，对话太长就会超限、丢掉进度。这个小脚本盯着对话长度：到第一条线提醒先写交接，到第二条线直接暂停。我自己日常在用。
 
 代码：[claude-context-guard](https://github.com/ruochuawa/claude-context-guard)
+
+### 让 Claude 直接画电路板的技能包
+
+<img src="assets/lceda-example.webp" width="420" alt="例子电路板的三维图：左边一个电阻和灯，右边是 NE555 闪灯电路">
+
+装上以后，用中文说想要什么电路，Claude（AI 助手）就能在电脑上的嘉立创EDA专业版（画电路板的软件）里放元件、连线、核对、画板。个人作品，不是官方插件，代码主要由 Claude 写。
+
+自带的例子在软件里从头跑过，两块板的设计规则检查都是 0 错误，没有拿去打样。上面是其中一块的三维预览。
+
+代码：[lceda-skill](https://github.com/ruochuawa/lceda-skill)
 
 ### 用自己的显卡跑小模型的网页
 
