@@ -78,6 +78,14 @@
 
 直接逛：[ruochuawa.github.io/ruochu-hall](https://ruochuawa.github.io/ruochu-hall/)　代码：[ruochu-hall](https://github.com/ruochuawa/ruochu-hall)
 
+### 角色动作穿模检查
+
+<img src="assets/clip-run.webp" width="420" alt="公开角色在展厅里跑步，裙摆和头发跟着动作摆">
+
+展厅角色站、走、跑、冲刺、跳的时候，裙子和头发可能穿进身体。这个脚本先按人形骨骼和弹簧骨挂点认出腿、裙子、头发，再自动跑这五个动作。判断裙子有没有陷进腿，看绑定姿势下的腿轮廓，深过 3 毫米才算。示例用的是公开角色 Victoria：这五个动作里，裙子都没有陷进腿。
+
+代码：[vrm-clip-check](https://github.com/ruochuawa/vrm-clip-check)
+
 ### 网页里的实时液体仿真
 
 <a href="https://ruochuawa.github.io/liquid-sim/"><img src="assets/liquid-sim.webp" width="420" alt="玻璃水槽里，塌下来的水柱刚撞上圆柱桥墩，两边溅起水珠，池底有晃动的光斑"></a>
