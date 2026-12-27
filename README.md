@@ -74,7 +74,7 @@
 
 <a href="https://ruochuawa.github.io/ruochu-hall/"><img src="assets/hall.webp" width="420" alt="三维展厅夜景：圆形展馆，中间是水池，两边是展台，窗外是月夜的海"></a>
 
-用 Three.js（网页三维库）和 Blender（三维建模软件）做的圆形展馆，作品按四类摆在展台上，可以走近看。笔记本自带的英特尔显卡，全高清画面实测约 60 帧每秒。
+用 Three.js（网页三维库）和 Blender（三维建模软件）做的圆形展馆，作品按四类摆在展台上，可以走近看；接上自带的轻量联机服务后，也能几个人同时进馆逛、做动作和发短消息。笔记本自带的英特尔显卡，全高清画面实测约 60 帧每秒。
 
 直接逛：[ruochuawa.github.io/ruochu-hall](https://ruochuawa.github.io/ruochu-hall/)　代码：[ruochu-hall](https://github.com/ruochuawa/ruochu-hall)
 
@@ -152,9 +152,27 @@
 
 直接打开：[hook.ruochu.wiki](https://hook.ruochu.wiki/)　代码：[ruochu-hook](https://github.com/ruochuawa/ruochu-hook)
 
-### 自己搭的服务
+### 文件快传和云剪贴板
 
-域名邮箱、本地小模型、远程写代码，都挂在自己的域名下，平时自己用。主要由 Gemini 做，Claude 后续修改。
+跨设备传小文件和文字片段的中转柜：文件自动分片上传、流式合并下载，也能开 6 位取件码免登录取件或阅后即焚。
+
+直接打开：[drop.ruochu.wiki](https://drop.ruochu.wiki/)　代码：[ruochu-drop](https://github.com/ruochuawa/ruochu-drop)
+
+### 轻量多前缀域名邮箱
+
+配合域名收信路由的自建邮局：一个账号下能开多个前缀子邮箱，来信可先原样转发到常用邮箱再入库保存。
+
+代码：[ruochu-mail](https://github.com/ruochuawa/ruochu-mail)
+
+### 静态站点邀请码门禁
+
+拦在整站前面的看门程序：输对邀请码才放行页面、模型和分块流式视频，支持单码随时撤销和网络试错限流，同一套逻辑能跑在云端也能跑在自有服务器上。
+
+代码：[ruochu-gate](https://github.com/ruochuawa/ruochu-gate)
+
+### 自己搭的其他服务
+
+本地小模型、远程写代码等平时自己用的服务，也挂在自己的域名下。主要由 Gemini 做，Claude 后续修改。
 
 ## 其他
 
