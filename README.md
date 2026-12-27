@@ -116,6 +116,42 @@
 
 代码：[local-model-lab](https://github.com/ruochuawa/local-model-lab)
 
+### 通信与信号交互实验室
+
+在浏览器里做调制、信道、误码、滤波和定点量化实验。全部计算都在当前页面完成。
+
+直接打开：[lab.ruochu.wiki](https://lab.ruochu.wiki/)　代码：[ruochu-lab](https://github.com/ruochuawa/ruochu-lab)
+
+### 射频阻抗匹配实验室
+
+用史密斯圆图看负载阻抗，可以一键求解 L 型匹配，并扫频看回波损耗。
+
+直接打开：[rf.ruochu.wiki](https://rf.ruochu.wiki/)　代码：[ruochu-rf](https://github.com/ruochuawa/ruochu-rf)
+
+### 数字逻辑与总线协议波形工作台
+
+看 UART、I2C、SPI 波形，画状态机和卡诺图，并导出 Verilog。
+
+直接打开：[logic.ruochu.wiki](https://logic.ruochu.wiki/)　代码：[ruochu-logic](https://github.com/ruochuawa/ruochu-logic)
+
+### 短链和加密密信
+
+自己用的短链统计，以及浏览器本地加密的阅后即焚密信。
+
+直接打开：[link.ruochu.wiki](https://link.ruochu.wiki/)　代码：[ruochu-link](https://github.com/ruochuawa/ruochu-link)
+
+### 服务状态看板
+
+定时检查公开站点是否还能打开，记下延迟、证书天数，连续失败才记为故障。
+
+直接打开：[status.ruochu.wiki](https://status.ruochu.wiki/)　代码：[ruochu-status](https://github.com/ruochuawa/ruochu-status)
+
+### 硬件遥测和长任务通知
+
+脚本跑完可以发通知，实验板可以上报数字并画成曲线。
+
+直接打开：[hook.ruochu.wiki](https://hook.ruochu.wiki/)　代码：[ruochu-hook](https://github.com/ruochuawa/ruochu-hook)
+
 ### 自己搭的服务
 
 域名邮箱、本地小模型、远程写代码，都挂在自己的域名下，平时自己用。主要由 Gemini 做，Claude 后续修改。
