@@ -138,25 +138,25 @@
 
 在浏览器里实时跑二维 FDTD（时域有限差分），可以直接手绘金属导体、介质和吸波材料，观察相控阵波束扫描、杨氏双缝干涉、介质透镜聚焦和金属波导截止现象，并导出场图和探针数据。代码由 Gemini（Antigravity）编写，我负责提需求与验收。
 
-代码：[ruochu-em](https://github.com/ruochuawa/ruochu-em)
+直接打开：[ruochuawa.github.io/ruochu-em](https://ruochuawa.github.io/ruochu-em/)　代码：[ruochu-em](https://github.com/ruochuawa/ruochu-em)
 
 ### PID 与控制系统实时沙盒
 
 内置质量-弹簧-阻尼、滞后温控炉、直流电机和非线性小车倒立摆四套被控对象，实时调 PID 参数、加抗饱和回算、点击画布注入冲量扰动，同时看时域指标和开环 Bode 裕度。主体代码由 Grok 编写，Gemini（Antigravity）协助验收与细节打磨。
 
-代码：[ruochu-ctrl](https://github.com/ruochuawa/ruochu-ctrl)
+直接打开：[ruochuawa.github.io/ruochu-ctrl](https://ruochuawa.github.io/ruochu-ctrl/)　代码：[ruochu-ctrl](https://github.com/ruochuawa/ruochu-ctrl)
 
 ### 数字信号处理与滤波器实时实验室
 
 在网页里合成含噪信号与扫频信号，对比 FIR 窗函数与 IIR 二阶节滤波效果；可以直接在 Z 平面上拖拽零极点观察频响变化与发散告警，并导出嵌入式 C 语言系数头文件。主体代码由 Grok 编写，Gemini（Antigravity）协助验收与细节打磨。
 
-代码：[ruochu-dsp](https://github.com/ruochuawa/ruochu-dsp)
+直接打开：[ruochuawa.github.io/ruochu-dsp](https://ruochuawa.github.io/ruochu-dsp/)　代码：[ruochu-dsp](https://github.com/ruochuawa/ruochu-dsp)
 
 ### 模拟电路与 SPICE 实时沙盒
 
 纯前端改进节点分析法（MNA）与非线性牛顿迭代求解器，带 RC 低通、RLC 谐振、桥式整流滤波、反相运放、Sallen-Key 有源滤波和弛张振荡器六套电路，实时展示节点电压着色、电流粒子流向、示波器与 AC 波特图，支持导出 SPICE 网表。代码由 Gemini（Antigravity）编写，我负责提需求与验收。
 
-代码：[ruochu-spice](https://github.com/ruochuawa/ruochu-spice)
+直接打开：[ruochuawa.github.io/ruochu-spice](https://ruochuawa.github.io/ruochu-spice/)　代码：[ruochu-spice](https://github.com/ruochuawa/ruochu-spice)
 
 ### 短链和加密密信
 
