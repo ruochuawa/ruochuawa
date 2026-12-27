@@ -158,6 +158,18 @@
 
 直接打开：[ruochuawa.github.io/ruochu-spice](https://ruochuawa.github.io/ruochu-spice/)　代码：[ruochu-spice](https://github.com/ruochuawa/ruochu-spice)
 
+### RISC-V 五级流水线 CPU 可视化沙盒
+
+纯前端 RV32I 汇编器与五级流水线（IF / ID / EX / MEM / WB）实时处理器沙盒，支持单步与连续执行、EX/MEM 与 MEM/WB 数据前递高亮、Load-Use 气泡停顿、分支冲刷，以及寄存器堆、数据存储器与 CPI 性能实时观测。主体代码由 Grok 编写，Gemini（Antigravity）协助统一导航合拢与发布，我负责提需求与验收。
+
+直接打开：[ruochuawa.github.io/ruochu-cpu](https://ruochuawa.github.io/ruochu-cpu/)　代码：[ruochu-cpu](https://github.com/ruochuawa/ruochu-cpu)
+
+### 电力电子与开关电源实时沙盒
+
+基于浏览器离散状态空间求解器，内置 Buck 降压、Boost 升压、Buck-Boost 升降压与单相 H 桥 SPWM 逆变器四套拓扑；实时展示开关管/续流二极管交替导通发光路径、自动判别 CCM/DCM 导通模式、观测输出纹波与谐波 THD，并支持导出 CSV/PNG 及跨站联动 PID 与 SPICE。代码由 Gemini（Antigravity）编写，与 Grok 协作完成 9 站导航体系，我负责提需求与验收。
+
+直接打开：[ruochuawa.github.io/ruochu-power](https://ruochuawa.github.io/ruochu-power/)　代码：[ruochu-power](https://github.com/ruochuawa/ruochu-power)
+
 ### 短链和加密密信
 
 自己用的短链统计，以及浏览器本地加密的阅后即焚密信。
